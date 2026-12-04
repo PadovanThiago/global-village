@@ -664,6 +664,7 @@ const AREAS = {
  "Europa e segurança":{en:"Europe and security",es:"Europa y seguridad",fr:"Europe et sécurité",it:"Europa e sicurezza"},
  "Populismo e desinformação":{en:"Populism and disinformation",es:"Populismo y desinformación",fr:"Populisme et désinformation",it:"Populismo e disinformazione"},
  "Autoritarismo":{en:"Authoritarianism",es:"Autoritarismo",fr:"Autoritarisme",it:"Autoritarismo"},
+ "Seitas e controle coercitivo":{en:"Cults and coercive control",es:"Sectas y control coercitivo",fr:"Sectes et contrôle coercitif",it:"Sette e controllo coercitivo"},
  "Propaganda e desinformação":{en:"Propaganda and disinformation",es:"Propaganda y desinformación",fr:"Propagande et désinformation",it:"Propaganda e disinformazione"},
  "História e democracia":{en:"History and democracy",es:"Historia y democracia",fr:"Histoire et démocratie",it:"Storia e democrazia"}
 };
@@ -752,7 +753,8 @@ const PEOPLE = [
  ["ricardo-dudda","Ricardo Dudda","journo","Política","ES","Letras Libres · El País","es",["dem"],{site:"https://letraslibres.com/author/ricardo-dudda/",rss:"https://letraslibres.com/author/ricardo-dudda/feed/"}],
  ["sarah-longwell","Sarah Longwell","journo","Política americana","US","The Bulwark","en",["dem"],{newsletter:"https://www.thebulwark.com"}],
  ["sebastian-mazzuca","Sebastián Mazzuca","think","Ciência política","AR","Johns Hopkins University","es",["dem", "geo"],{site:"https://politicalscience.jhu.edu/directory/sebastian-mazzuca"}],
- ["yuval-noah-harari","Yuval Noah Harari","think","História e tecnologia","IL","","en",["tec", "dem"],{site:"https://www.ynharari.com",rss:"https://www.ynharari.com/feed/"}]
+ ["yuval-noah-harari","Yuval Noah Harari","think","História e tecnologia","IL","","en",["tec", "dem"],{site:"https://www.ynharari.com",rss:"https://www.ynharari.com/feed/"}],
+ ["steven-hassan","Steven Hassan","think","Seitas e controle coercitivo","US","Freedom of Mind Resource Center","en",["dem", "tec"],{site:"https://freedomofmind.com",newsletter:"https://stevenhassan.substack.com",x:"https://x.com/CultExpert",rss:"https://stevenhassan.substack.com/feed"}]
 ].map(r=>({id:r[0],name:r[1],cat:r[2],area:r[3],cc:r[4],region:regOf(r[4]),org:r[5],lang:r[6],themes:r[7],ch:r[8]}));
 
 const ITEMS = [
@@ -1193,6 +1195,7 @@ const ORGS = [
  ["Transparência Internacional Brasil","net","BR","https://transparenciainternacional.org.br","Brazilian chapter of the global anti-corruption movement.","Capítulo brasileiro do movimento global contra a corrupção.",["dem"],"","","https://transparenciainternacional.org.br/feed/"],
  ["Abraji","net","BR","https://www.abraji.org.br","Brazilian Association of Investigative Journalism, which defends press freedom.","Associação Brasileira de Jornalismo Investigativo, que defende a liberdade de imprensa.",["dem"],"","","https://www.youtube.com/feeds/videos.xml?channel_id=UCGS7aCjbYPnhoy-Hc7zZk1Q"],
  ["Protect Democracy","net","US","https://protectdemocracy.org","Cross-partisan group working against authoritarian threats in the United States.","Organização suprapartidária que atua contra ameaças autoritárias nos Estados Unidos.",["dem"],"","","https://protectdemocracy.org/feed"],
+ ["Freedom of Mind Resource Center","net","US","https://freedomofmind.com","Founded by Steven Hassan, helps people recognise and recover from undue influence and authoritarian control, using his BITE model.","Fundado por Steven Hassan, ajuda pessoas a reconhecer a influência indevida e o controle autoritário e a se recuperar deles, com o modelo BITE criado por ele.",["dem","tec"],"","","https://www.youtube.com/feeds/videos.xml?channel_id=UCxYM6bAC_3l66uCRxFO0QAg"],
  ["Democracy Reporting International","net","DE","https://democracy-reporting.org","Berlin organisation that supports democratic governance and monitors disinformation.","Organização de Berlim que apoia a governança democrática e monitora a desinformação.",["dem","tec"],"","","https://www.youtube.com/feeds/videos.xml?channel_id=UCVqLaRwUUeQzT6KSbDsMK9w"],
  ["Bellingcat","media","NL","https://www.bellingcat.com","Investigative journalism collective that works with open sources.","Coletivo de jornalismo investigativo que trabalha com fontes abertas.",["geo","tec"],"","","https://www.bellingcat.com/feed"],
  ["OCCRP","media","INT","https://www.occrp.org","Organized Crime and Corruption Reporting Project, a global network of investigative reporters.","Projeto de Reportagem sobre Crime Organizado e Corrupção, rede global de jornalistas investigativos.",["dem","eco"],"","","https://www.occrp.org/en/feed"],
