@@ -4,6 +4,19 @@ Fatos que entraram nas últimas edições da newsletter, do mais novo para o mai
 
 Formato de cada entrada: data, título da imagem do dia, link do Diário e, para cada fato, o título curto, o tema, a região e, se for desdobramento, o que mudou.
 
+## 15/12/2026 · A cúpula no clube do anfitrião
+
+Diário: https://claude.ai/artifact/4ZDeBniwsD4AKNjBf4Saox
+
+- Em destaque. O primeiro dia do G20 em Doral, com o culto a Trump e a mistura do público com o patrimônio dele (diárias, estátua, Mar-a-Lago, Rota Trump), mais Putin por vídeo e as tréguas de fim de ano · geo · Estados Unidos e mundo · desdobramento de 14/12 (a cúpula aconteceu)
+- O Senegal põe o orçamento em vigor por decreto contra a Assembleia de Sonko · dem · África
+- Hong Kong condena Joshua Wong a mais dez anos por falar ao Congresso americano · dem · Ásia
+- A Colômbia rompe com Cuba e a Nicarágua · geo · América Latina · desdobramento de 14/12 (a ruptura formal)
+- O Iraque prende seis profissionais da Al-Baghdadia TV · tec · Oriente Médio
+- A Nvidia suspende vendas à China e a intimação de grande júri, antes do depoimento de Lutnick em 17/12 · tec · Estados Unidos e China · desdobramento de 24/11
+
+Entre 26/11 e 15/12 houve edições em 30/11, 1, 2, 3, 4, 7, 9, 11 e 14/12 que não foram registradas aqui. Leia os Diários pela lista de artifacts.
+
 ## 26/11/2026 · Fechar a porta aos autocratas
 
 Diário: https://claude.ai/artifact/6n5NicrQnae4XqZo3J9Vne
