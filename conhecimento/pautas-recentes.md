@@ -4,6 +4,16 @@ Fatos que entraram nas últimas edições da newsletter, do mais novo para o mai
 
 Formato de cada entrada: data, título da imagem do dia, link do Diário e, para cada fato, o título curto, o tema, a região e, se for desdobramento, o que mudou.
 
+## 16/12/2026 · O que se apaga e o que se investiga
+
+Diário: https://claude.ai/artifact/RkJR6FfKM6ypB5BzzYLPiG
+
+- Em destaque. A Declaração de Doral fecha o G20 sem citar a guerra na Ucrânia nem a do Irã, e sem a Carta da ONU e a integridade territorial · geo · Estados Unidos e mundo · desdobramento de 14 e 15/12 (o texto final)
+- Em destaque. Trump cobra eleição de Zelensky, que se diz pronto a sair se a guerra acabar, e repete que Putin quer acordo · geo · Europa e Estados Unidos · desdobramento de 15/12 (a exigência de Putin sobre a Corte Constitucional)
+- Israel aprova comissão independente sobre o 7 de outubro, e Lapid muda o tom da diplomacia · dem · Oriente Médio · desdobramento de 14/12 (a posse de Eisenkot)
+- A maior troca de prisioneiros da guerra e o ataque de mísseis a Kiev na mesma noite · geo · Europa do Leste · desdobramento de 15/12 (as tréguas)
+- Indultos em Caracas (mais de mil) e em Havana (709), com presos políticos ainda em alta em Cuba e a ameaça militar americana · dem · América Latina · desdobramento de 14/12 (a oferta de exílio a Havana)
+
 ## 15/12/2026 · A cúpula no clube do anfitrião
 
 Diário: https://claude.ai/artifact/4ZDeBniwsD4AKNjBf4Saox
