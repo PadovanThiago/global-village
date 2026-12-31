@@ -72,7 +72,7 @@ Antes de escolher os candidatos, leia `conhecimento/pautas-recentes.md` e os doi
 
 Assuntos que Thiago pediu para acompanhar de perto num período. Enquanto valerem, têm seção própria no topo da pauta sempre que houver análise nova de fonte aprovada, mesmo que outro assunto tenha mais volume. Retire a pauta da lista quando o prazo passar. A seção própria também segue a memória das pautas. Sem fato novo desde a última edição, ela traz só uma linha dizendo isso, e o assunto não vira candidato.
 
-- **Eleições de meio de mandato nos Estados Unidos** (votação em 3/11/2026), até o fim da apuração e das contestações, por volta de 13/11/2026. Prioridade para as regras do jogo (pressão sobre a contagem, observadores, ações na Justiça, ameaças de não reconhecer o resultado), para os resultados e para o que as vozes da base dizem sobre eles.
+Nenhuma pauta em destaque no momento.
 
 ### Temas de acompanhamento
 
