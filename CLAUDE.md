@@ -1,6 +1,6 @@
 # Global Village · contexto para o Claude Code
 
-Global Village é um agregador internacional de análises do mundo contemporâneo pela lente da democracia liberal. O editor é Thiago Padovan. O lançamento para uma base controlada está marcado para 20/11/2026.
+Global Village é um agregador internacional de análises do mundo contemporâneo pela lente da democracia liberal. O editor é Thiago Padovan. O projeto já foi lançado, com as newsletters diárias.
 
 ## Como o site é feito
 - Um único arquivo, `index.html`, com HTML, CSS e JavaScript puros. Não há build nem dependências. Publicado pelo GitHub Pages a partir da branch `main`.
@@ -35,7 +35,6 @@ Global Village é um agregador internacional de análises do mundo contemporâne
 - Thiago revisa e aprova. Mudanças visíveis vão por pull request com um resumo curto em português.
 
 ## Pendências conhecidas
-- O `index.html` tem `<meta name="robots" content="noindex, nofollow">` durante a fase de teste. Retirar no lançamento para o site aparecer nas buscas.
 - Separar os dados em arquivos JSON quando o volume crescer.
 - Portal de curadoria (artifact "Global Village Curadoria" no claude.ai, https://claude.ai/artifact/MA4yjRaLbECoNTeEHv46Xg): a Mesa do editor só aparece para o dono, e os curadores entram como Contribuidor. Nos dados a separação ainda é só visual, porque votos, decisões e notas do editor ficam no mesmo registro de cada item, que qualquer Contribuidor lê e altera. Antes de ampliar o conselho além dos primeiros cinco curadores de confiança, mover os votos para um espaço por curador e as decisões do editor para um caminho só do editor, migrando os dados existentes. A aba Contexto regional já nasceu nesse modelo, com a validação de cada curador em `validacoes/<id do curador>` e a aprovação do editor em `editor/contexto`, que só o dono grava.
 - O Buttondown foi usado nos testes de outubro de 2026 e deixou de ser o meio de envio. Os materiais em `brand/buttondown/` ficaram como histórico.
