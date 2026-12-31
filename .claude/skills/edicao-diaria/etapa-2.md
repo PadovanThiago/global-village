@@ -55,4 +55,6 @@ Textos em português seguem as regras do `CLAUDE.md`: sem travessões, sem dois-
 
 ## 8. Relato da etapa 2
 
+Antes do relato, acrescente no topo de `conhecimento/pautas-recentes.md` a edição do dia, no formato do arquivo, e inclua o arquivo no commit do PR do feed. Edições especiais (dossiês) também entram. Apague as entradas com mais de três semanas.
+
 Termine com um resumo curto para Thiago: os fatos da edição, o título da imagem do dia, os casos de contexto regional, o link do PR e o link do documento.
