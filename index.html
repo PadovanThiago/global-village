@@ -59,6 +59,9 @@ h1,h2,h3{text-wrap:balance}
 /* top strip + header */
 .strip{background:var(--soft);color:var(--ink);font-size:13px;border-bottom:1px solid var(--rule)}
 .strip .wrap{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;padding-block:6px}
+.to-villa{display:inline-flex;align-items:center;min-height:32px;font-weight:700;text-decoration:none}
+.to-villa:hover{text-decoration:underline}
+.strip #today{margin-right:auto}
 .langs{display:flex;gap:4px}
 .langs button{min-width:40px;min-height:32px;font:inherit;font-weight:700;font-size:12px;letter-spacing:.06em;cursor:pointer;border:1px solid var(--rule);background:transparent;color:var(--ink)}
 .langs button[aria-pressed="true"]{background:var(--signal);border-color:var(--signal);color:var(--signal-ink)}
@@ -586,6 +589,7 @@ svg.nd circle,svg.nd rect,svg.nd path{stroke-width:1.5}
 <body>
 
 <div class="strip"><div class="wrap">
+  <a class="to-villa" href="https://projeto-villa.org/">← Projeto Villa</a>
   <span id="today"></span>
   <div class="langs" role="group" aria-label="Language" id="langs"></div>
 </div></div>
@@ -2590,7 +2594,7 @@ function shell(route){
   document.getElementById("nav").innerHTML=links.map(([h,l,k])=>'<a href="#'+h+'"'+((k||h)===cur?' aria-current="page"':"")+'>'+esc(l)+'</a>').join("");
   document.getElementById("searchBtn").setAttribute("aria-label",t("search"));
   document.getElementById("footer").innerHTML='<div class="wrap"><div class="cols">'+
-   '<div style="display:flex;flex-direction:column;gap:12px"><img class="logo logo-b" src="gv-logo-dark.png" alt="Global Village" style="height:36px;align-self:flex-start"><img class="logo logo-w" src="gv-logo-light.png" alt="Global Village" style="height:36px;align-self:flex-start"><p class="muted" style="margin:0;font-size:14px">'+esc(t("tagline"))+'</p></div>'+
+   '<div style="display:flex;flex-direction:column;gap:12px"><img class="logo logo-b" src="gv-logo-dark.png" alt="Global Village" style="height:36px;align-self:flex-start"><img class="logo logo-w" src="gv-logo-light.png" alt="Global Village" style="height:36px;align-self:flex-start"><p class="muted" style="margin:0;font-size:14px">'+esc(t("tagline"))+'</p><a href="https://projeto-villa.org/" style="font-size:15px">← Projeto Villa</a></div>'+
    '<div><h2>'+esc(t("footer_nav"))+'</h2><ul>'+links.filter(l=>!l[2]).map(([h,l])=>'<li><a href="#'+h+'">'+esc(l)+'</a></li>').join("")+'</ul></div>'+
    '<div><h2>'+esc(t("footer_topics"))+'</h2><ul>'+TH.map(x=>'<li><a href="#tema-'+x+'">'+esc(t("th_"+x))+'</a></li>').join("")+'</ul></div>'+
    '<div><h2>'+esc(t("footer_lang"))+'</h2><ul>'+["en","pt","es","fr","it"].map(l=>'<li><a href="#" data-lang="'+l+'">'+({pt:"Português",en:"English",es:"Español",fr:"Français",it:"Italiano"})[l]+'</a></li>').join("")+'</ul></div>'+
